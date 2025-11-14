@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLASHAT MA</title>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>⚡فزورة الايفنت⚡</h1>
+
+        <div class="question">
+            <h2>السؤال :</h2>
+            <p>ما هو اسم أول جامعة في العالم العربي؟</p>
+        </div>
+
+        <input type="text" id="answer" placeholder="اكتب إجابتك هنا..." />
+
+        <button id="submitBtn" onclick="checkAnswer()">إرسال الإجابة</button>
+
+        <div id="result" class="result"></div>
+
+        <div class="coupon" id="coupon">
+            <img src="./Screenshot 2025-11-14 230923.png" alt="كوبون الجايزة">
+            <p>🎁 خذ سكرين شوت واعرضه في الإيفنت لتستلم جايزتك!</p>
+          </div>
+      
+          <div class="footer">
+            <p>شكراً لمشاركتك في الإيفنت! 🎉</p>
+          </div>
+        </div>
+      
+        <script>
+
+const jsConfetti = new JSConfetti();
+
+          function checkAnswer() {
+            const answer = document.getElementById('answer').value.trim().toLowerCase();
+            const correctAnswer = "القرويين";
+            const resultDiv = document.getElementById('result');
+            const couponDiv = document.getElementById('coupon');
+            const submitBtn = document.getElementById('submitBtn');
+            const inputField = document.getElementById('answer');
+      
+         
+            submitBtn.disabled = true;
+            submitBtn.textContent = "تم الإرسال...";
+            inputField.disabled = true;
+      
+            if (answer.includes("قرويين") || answer.includes("القرويين")) {
+            
+              resultDiv.style.display = 'block';
+              resultDiv.style.background = 'rgba(0, 255, 0, 0.2)';
+              resultDiv.style.color = '#a8e6cf';
+              resultDiv.innerHTML = '✅ إجابة صحيحة! مبروك 🎉';
+      
+              couponDiv.style.display = 'block';
+
+              jsConfetti.addConfetti({
+          emojis: ['🎉', '🎊'],
+          emojiSize: 80,
+          confettiNumber: 50,
+        });
+
+
+            } else {
+             
+              resultDiv.style.display = 'block';
+              resultDiv.style.background = 'rgba(255, 0, 0, 0.2)';
+              resultDiv.style.color = '#ff6b6b';
+              resultDiv.innerHTML = '❌ خطأ! حظًا أوفر في المرة القادمة 😊';
+            }
+      
+         
+            inputField.style.display = 'none';
+            submitBtn.style.display = 'none';
+          }
+        </script>
+
+           
+    </div>
+    
+</body>
+</html>

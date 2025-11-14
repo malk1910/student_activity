@@ -1,0 +1,114 @@
+html{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+body {
+    font-family: 'Cairo', sans-serif;
+    background: linear-gradient(135deg, #37287e, #85349a);
+    color: #fff;
+    min-height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+  .container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+  }
+  h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color:#fff;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  }
+  .question {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 5px;
+    border-radius: 15px;
+    margin: 10px 0;
+    font-size: 18px;
+    
+  }
+  input {
+    width: 95%;
+    padding: 12px;
+    margin: 15px 0;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+  }
+
+  button {
+    background: #ffd700;
+    color: #493f88;
+    border: none;
+    padding: 14px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  }
+  button:hover {
+    background: #ffed4e;
+    transform: translateY(-3px);
+  }
+  button:disabled {
+    background: #999;
+    cursor: not-allowed;
+    transform: none;
+  }
+  .result {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    min-height: 60px;
+    display: none;
+  }
+
+  .coupon {
+    display: none;
+    margin-top: 25px;
+    animation: fadeIn 0.8s ease-in;
+  }
+
+  .coupon img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 15px;
+    border: 3px dashed #ffd700;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  }
+  .coupon p {
+    margin-top: 15px;
+    font-size: 16px;
+    color: #a8e6cf;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  .footer {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #ccc;
+  }
